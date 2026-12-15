@@ -889,17 +889,17 @@
           smartSpeed: 800,
         });
 
-        const carouselEl = document.querySelector("#slider-1");
+        const carouselEl = document.querySelector("#upcoming-no-arrow");
 
         const observer = new IntersectionObserver(
           function (entries) {
             entries.forEach(function (entry) {
               if (entry.isIntersecting) {
                 // Carousel is visible → start autoplay
-                $("#slider-1").trigger("play.owl.autoplay", [4000]);
+                $("#upcoming-no-arrow").trigger("play.owl.autoplay", [4000]);
               } else {
                 // Carousel left the viewport → stop autoplay
-                $("#slider-1").trigger("stop.owl.autoplay");
+                $("#upcoming-no-arrow").trigger("stop.owl.autoplay");
               }
             });
           },
