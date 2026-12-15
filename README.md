@@ -66,7 +66,7 @@ npm install sass
 - **Dual Universe Coverage** — Full Marvel and DC sections, each with dedicated universe hub pages
 - **Hero Profiles** — 24 individual hero detail pages with origins, powers & abilities, creators, first appearances, and 3-image galleries
 - **Team Profiles** — 18 team pages featuring clickable team member icon grids, first appearances, team overviews, and powers
-- **Upcoming Movies & TV Series** — Release dates, synopsis, trailers, and image galleries for upcoming titles across both universes
+- **Upcoming Movies & Series** — Release dates, synopsis, trailers, and image galleries for upcoming titles across both universes
 - **Universe Hub Pages** — Dedicated Marvel and DC pages aggregating heroes, teams, and upcoming content per universe
 - **Hero/Team Filter** — JavaScript-powered filter tabs on All Heroes and All Teams pages to filter by Marvel, DC, or All
 - **Breadcrumb Navigation** — Breadcrumbs on all inner pages for clear site hierarchy
